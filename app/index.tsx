@@ -1,25 +1,15 @@
 /**
  * My To Do List App
- *@author Tram Nguyen
+ * @author Tram Nguyen
  * @format
  */
 
-
-
-
-import React from 'react';
-import { SafeAreaView } from 'react-native';
-
-import ToDoForm from '../components/ToDoForm';
-import ToDoList from '../components/ToDoList';
+import React from "react";
+import App from "../components/App";
 
 const Index = () => {
-  return (
-    <SafeAreaView>
-      <ToDoList />
-      <ToDoForm />
-    </SafeAreaView>
-  );
+  return <App />;
 };
 
 export default Index;
+
